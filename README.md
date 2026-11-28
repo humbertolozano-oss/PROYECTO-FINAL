@@ -11,9 +11,9 @@
 | Nombre del Integrante | Usuario GitHub | Responsabilidad Principal |
 | :--- | :--- | :--- |
 | Humberto Lozano | `@humbertolozano-oss` | Coordinación y Motor de Simulación (`models/`) |
-| [Jefry  2] | `@[usuario_github_2]` | Interfaz Gráfica de Usuario Tkinter (`ui/`) |
-| [Nombre Integrante 3] | `@[usuario_github_3]` | Procesamiento Analítico y Métricas (`analytics/`) |
-| [Nombre Integrante 4] | `@[usuario_github_4]` | Pruebas Unitarias, Casos de Prueba y Documentación (`tests/`) |
+| [Jefry Moncada 2] | `@[usuario_github_2]` | Interfaz Gráfica de Usuario Tkinter (`ui/`) |
+| [Valeria Valentina Eisaga 3] | `@[usuario_github_3]` | Procesamiento Analítico y Métricas (`analytics/`) |
+| [Jhon A. Pescador 4] | `@[usuario_github_4]` | Pruebas Unitarias, Casos de Prueba y Documentación (`tests/`) |
 
 ---
 
